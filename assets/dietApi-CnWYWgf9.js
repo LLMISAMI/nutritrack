@@ -1,0 +1,1 @@
+import{o as e}from"./authStore-Db-SHy8s.js";var t=t=>e.get(`/diet`,{params:t}),n=()=>e.get(`/diet/public`),r=t=>e.post(`/diet`,t),i=t=>e.delete(`/diet/${t}`);export{n as i,i as n,t as r,r as t};

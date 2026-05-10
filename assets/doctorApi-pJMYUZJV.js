@@ -1,0 +1,1 @@
+import{o as e}from"./authStore-Db-SHy8s.js";var t=()=>e.get(`/doctors/patients`),n=t=>e.get(`/doctors/patients`,{params:t}),r=()=>e.get(`/doctors/public`),i=t=>e.patch(`/doctors/profile`,t);export{i,t as n,r,n as t};

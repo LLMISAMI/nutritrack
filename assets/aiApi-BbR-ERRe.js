@@ -1,0 +1,1 @@
+import{o as e}from"./authStore-Db-SHy8s.js";var t=t=>e.post(`/ai/scan`,t,{headers:{"Content-Type":`multipart/form-data`}}),n=t=>e.post(`/ai/chatbot`,t);export{t as n,n as t};

@@ -1,0 +1,1 @@
+import{o as e}from"./authStore-Db-SHy8s.js";var t=()=>e.get(`/chat/unread/count`),n=(t,n)=>e.get(`/chat/${t}`,{params:n});export{t as n,n as t};
